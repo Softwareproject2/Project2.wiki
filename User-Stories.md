@@ -3,7 +3,7 @@ users, in our case drivers:
 1.User can log into the system using the correct credentials.
 2.  User can view the homepage.
 3.  User can view the Test Screen which consists of all the test modules.
-4.  User can take the Color Test-Thus is used to check for color blindness.
+4.  User can take the Color Test-This is used to check for color blindness.
 5.  User can take Vision Acuity Test-This  test checks clarity of vision.
 6.  User can take question test-This is a question based test to determine the patient health and lifestyle.
 7.  User can view test score.
